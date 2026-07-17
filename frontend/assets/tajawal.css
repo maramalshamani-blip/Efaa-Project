@@ -1,0 +1,18 @@
+@font-face {
+  font-family: 'Tajawal';
+  font-style: normal;
+  font-weight: 400;
+  src: url("./fonts/tajawal-arabic-400-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: 'Tajawal';
+  font-style: normal;
+  font-weight: 500;
+  src: url("./fonts/tajawal-arabic-500-normal.woff2") format("woff2");
+}
+@font-face {
+  font-family: 'Tajawal';
+  font-style: normal;
+  font-weight: 700;
+  src: url("./fonts/tajawal-arabic-700-normal.woff2") format("woff2");
+}

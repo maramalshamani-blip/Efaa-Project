@@ -1,0 +1,10 @@
+{
+  "name": "Maya",
+  "age": 21,
+  "occupation": "طالب",
+  "monthly_income": 900.0,
+  "first_goal_name": "سيارة",
+  "first_goal_target": 25000.0,
+  "savings_preference_pct": 20.0,
+  "created_at": "2026-07-17"
+}

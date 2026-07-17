@@ -1,0 +1,10 @@
+[
+  {
+    "id": "g1",
+    "name": "سيارة",
+    "icon": "ti-target",
+    "target": 25000.0,
+    "saved": 0,
+    "color": "#D85A30"
+  }
+]

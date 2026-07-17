@@ -1,0 +1,5 @@
+fastapi
+uvicorn[standard]
+arabic-reshaper
+python-bidi
+reportlab

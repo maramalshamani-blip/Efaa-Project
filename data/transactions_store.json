@@ -1,0 +1,419 @@
+{
+  "2024-05": [
+    {
+      "id": "txn_16d6f133",
+      "date": "2024-05-30T16:33:25",
+      "merchant_name": "Uber",
+      "amount": -6.24,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_a57766d4",
+      "date": "2024-05-30T02:36:13",
+      "merchant_name": "Aramco محطة وقود",
+      "amount": -12.76,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_7b313b5f",
+      "date": "2024-05-28T12:34:38",
+      "merchant_name": "ماكدونالدز",
+      "amount": -10.05,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_d628a269",
+      "date": "2024-05-28T01:43:06",
+      "merchant_name": "Starbucks",
+      "amount": -3.25,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_76dca70b",
+      "date": "2024-05-24T21:05:17",
+      "merchant_name": "Panda",
+      "amount": -23.3,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_7b60cd4a",
+      "date": "2024-05-24T14:50:10",
+      "merchant_name": "ماكدونالدز",
+      "amount": -7.8,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_ac4d0107",
+      "date": "2024-05-24T13:36:58",
+      "merchant_name": "البيك",
+      "amount": -6.26,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_cfb00fb8",
+      "date": "2024-05-24T12:20:26",
+      "merchant_name": "Starbucks",
+      "amount": -4.15,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_afa3c27c",
+      "date": "2024-05-23T05:29:13",
+      "merchant_name": "هرفي",
+      "amount": -3.33,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_7a4c4b5f",
+      "date": "2024-05-22T09:21:51",
+      "merchant_name": "Jahez",
+      "amount": -11.55,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_119afc45",
+      "date": "2024-05-20T23:48:43",
+      "merchant_name": "Netflix اشتراك",
+      "amount": -5.85,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_b8da4ab2",
+      "date": "2024-05-19T18:10:59",
+      "merchant_name": "Careem",
+      "amount": -5.0,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_49a0c919",
+      "date": "2024-05-19T14:38:49",
+      "merchant_name": "Subway",
+      "amount": -3.78,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_25261a70",
+      "date": "2024-05-18T20:39:11",
+      "merchant_name": "Spotify اشتراك",
+      "amount": -2.85,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_6f5e3d60",
+      "date": "2024-05-18T06:17:38",
+      "merchant_name": "هرفي",
+      "amount": -6.74,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_3a92e6ee",
+      "date": "2024-05-17T23:30:57",
+      "merchant_name": "تحويل من صديق",
+      "amount": 14.79,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_8ce18ad3",
+      "date": "2024-05-17T20:49:40",
+      "merchant_name": "Starbucks",
+      "amount": -4.91,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_08981127",
+      "date": "2024-05-14T05:27:49",
+      "merchant_name": "Careem",
+      "amount": -3.14,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_bc1f489c",
+      "date": "2024-05-12T16:47:07",
+      "merchant_name": "دفعة تابي",
+      "amount": -27.61,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_00d54b1c",
+      "date": "2024-05-12T13:49:29",
+      "merchant_name": "ماكدونالدز",
+      "amount": -4.08,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_4d3facd8",
+      "date": "2024-05-12T10:58:33",
+      "merchant_name": "Subway",
+      "amount": -6.89,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_585cfaa2",
+      "date": "2024-05-11T11:37:29",
+      "merchant_name": "Starbucks",
+      "amount": -5.47,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_b5f95975",
+      "date": "2024-05-10T07:45:41",
+      "merchant_name": "SHEIN",
+      "amount": -18.7,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_d4e97478",
+      "date": "2024-05-09T06:51:27",
+      "merchant_name": "Noon",
+      "amount": -26.08,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_f5365eb8",
+      "date": "2024-05-08T20:42:10",
+      "merchant_name": "Starbucks",
+      "amount": -6.69,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_fa0e66e4",
+      "date": "2024-05-08T09:43:33",
+      "merchant_name": "Jahez",
+      "amount": -6.59,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_7d8df9c5",
+      "date": "2024-05-06T22:06:49",
+      "merchant_name": "HungerStation",
+      "amount": -6.84,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_0aab6300",
+      "date": "2024-05-06T15:14:39",
+      "merchant_name": "Starbucks",
+      "amount": -6.74,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_34f9bf45",
+      "date": "2024-05-06T08:50:43",
+      "merchant_name": "Careem",
+      "amount": -7.55,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_16b4ee2d",
+      "date": "2024-05-01T09:00:00",
+      "merchant_name": "راتب شهري",
+      "amount": 900.0,
+      "currency": "SAR"
+    }
+  ],
+  "2024-04": [
+    {
+      "id": "txn_c5f7131c",
+      "date": "2024-04-29T12:56:47",
+      "merchant_name": "Jahez",
+      "amount": -7.82,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_8b5483d2",
+      "date": "2024-04-27T00:44:48",
+      "merchant_name": "هرفي",
+      "amount": -4.43,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_d9c515d1",
+      "date": "2024-04-25T04:28:22",
+      "merchant_name": "البيك",
+      "amount": -8.03,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_2cd7210a",
+      "date": "2024-04-24T23:33:03",
+      "merchant_name": "البيك",
+      "amount": -10.43,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_e1917c13",
+      "date": "2024-04-24T08:58:06",
+      "merchant_name": "Starbucks",
+      "amount": -4.86,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_151f52a0",
+      "date": "2024-04-23T20:51:13",
+      "merchant_name": "ماكدونالدز",
+      "amount": -10.28,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_30690b44",
+      "date": "2024-04-21T23:47:29",
+      "merchant_name": "Aramco محطة وقود",
+      "amount": -21.25,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_2ab9b347",
+      "date": "2024-04-20T20:54:05",
+      "merchant_name": "Jahez",
+      "amount": -5.52,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_fa831ba3",
+      "date": "2024-04-20T08:40:28",
+      "merchant_name": "Amazon.sa",
+      "amount": -30.46,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_880f3211",
+      "date": "2024-04-19T06:28:20",
+      "merchant_name": "دفعة تمارا",
+      "amount": -23.24,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_160d77e4",
+      "date": "2024-04-18T05:43:18",
+      "merchant_name": "Starbucks",
+      "amount": -2.58,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_c6e71711",
+      "date": "2024-04-16T18:06:50",
+      "merchant_name": "HungerStation",
+      "amount": -14.96,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_0a407c00",
+      "date": "2024-04-15T23:50:29",
+      "merchant_name": "Subway",
+      "amount": -7.6,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_c43e0cf0",
+      "date": "2024-04-15T19:41:19",
+      "merchant_name": "البيك",
+      "amount": -10.83,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_eea9e535",
+      "date": "2024-04-15T08:36:22",
+      "merchant_name": "Aramco محطة وقود",
+      "amount": -10.79,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_4cdf8fb8",
+      "date": "2024-04-13T22:19:56",
+      "merchant_name": "Careem",
+      "amount": -5.1,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_d12579f9",
+      "date": "2024-04-13T00:25:15",
+      "merchant_name": "Jahez",
+      "amount": -10.35,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_0faacdd9",
+      "date": "2024-04-11T19:31:18",
+      "merchant_name": "Starbucks",
+      "amount": -5.81,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_28915cd3",
+      "date": "2024-04-10T05:14:28",
+      "merchant_name": "جرير",
+      "amount": -11.64,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_af6c49e3",
+      "date": "2024-04-07T10:12:36",
+      "merchant_name": "HungerStation",
+      "amount": -8.02,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_0f776082",
+      "date": "2024-04-06T08:32:34",
+      "merchant_name": "جامعة - رسوم دراسية",
+      "amount": -94.35,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_592eecb9",
+      "date": "2024-04-05T12:31:38",
+      "merchant_name": "Danube",
+      "amount": -28.06,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_b0a4539b",
+      "date": "2024-04-03T19:38:25",
+      "merchant_name": "IKEA",
+      "amount": -69.19,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_0de57170",
+      "date": "2024-04-03T11:30:41",
+      "merchant_name": "هرفي",
+      "amount": -7.73,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_33d7c649",
+      "date": "2024-04-03T09:24:10",
+      "merchant_name": "Uber",
+      "amount": -3.21,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_712ddace",
+      "date": "2024-04-03T07:53:57",
+      "merchant_name": "Careem",
+      "amount": -8.77,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_e5283a2b",
+      "date": "2024-04-02T08:26:01",
+      "merchant_name": "HungerStation",
+      "amount": -7.02,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_7d916b90",
+      "date": "2024-04-01T10:34:09",
+      "merchant_name": "Jahez",
+      "amount": -13.32,
+      "currency": "SAR"
+    },
+    {
+      "id": "txn_2e09e9c3",
+      "date": "2024-04-01T09:00:00",
+      "merchant_name": "راتب شهري",
+      "amount": 900.0,
+      "currency": "SAR"
+    }
+  ]
+}
